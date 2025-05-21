@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # (In)tervention (M)odel for (A)ir (P)ollution
 
 [![Code check](https://github.com/spatialmodel/inmap/actions/workflows/check.yml/badge.svg)](https://github.com/spatialmodel/inmap/actions/workflows/check.yml) [![Coverage Status](https://coveralls.io/repos/github/spatialmodel/inmap/badge.svg?branch=master)](https://coveralls.io/github/spatialmodel/inmap?branch=master) [![Go Reference](https://pkg.go.dev/badge/github.com/spatialmodel/inmap.svg)](https://pkg.go.dev/github.com/spatialmodel/inmap) [![Go Report Card](https://goreportcard.com/badge/github.com/spatialmodel/inmap)](https://goreportcard.com/report/github.com/spatialmodel/inmap)
@@ -99,3 +100,8 @@ Information on how to run the preprocessor is [here](docs/cmd/inmap_preproc.md),
 ## API
 
 The InMAP package is split into an executable program and an application programming interface (API). The documentation [here](http://godoc.org/github.com/spatialmodel/inmap) shows the functions available in the API and how they work.
+=======
+## Hi there 👋
+
+This repository contains data and code from a multi-institute collaboration. Licensing and sharing terms are under discussion. Please do not distribute without permission.
+>>>>>>> b2efaaa0e4ff9f84ff799714adde5a64948ef647
