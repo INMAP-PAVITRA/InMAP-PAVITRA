@@ -1,0 +1,36 @@
+InMAPData = "/home/chandra/InMAP_India/inmap_wrfchem_2017_v2_oli_240524.ncf"
+
+creategrid=true
+static=true
+
+EmissionsShapefiles = ["/media/Emissions_1.shp","/media/Emissions_2.shp"]
+
+EmissionUnits = "kg/year"
+
+OutputFile ="/media/chandra/SSD/inmap.shp"
+LogFile = "/media/chandra/SSD/inmap.log"
+
+[OutputVariables]
+TotalPM25 = "PrimaryPM25 + pNH4 + pSO4 + pNO3 + SOA"
+pPM25 = "PrimaryPM25"
+pNH4 = "pNH4"
+pSO4 = "pSO4"
+pNO3 = "pNO3"
+SOA = "SOA"
+
+[VarGrid]
+HiResLayers=8
+VariableGridXo= -2298000.274
+VariableGridYo= -202000.500
+VariableGridDx= 64000.0
+VariableGridDy= 64000.0
+Xnests= [70,2,2,2,2,2,2]
+Ynests= [76,2,2,2,2,2,2]
+GridProj= "+proj=lcc +lat_1=33.000000 +lat_2=45.000000 +lat_0=40.000000 +lon_0=-97.000000 +x_0=0 +y_0=0 +a=6370997.000000 +b=6370997.000000 +to_meter=1"
+PopDensityThreshold= 0.01
+PopThreshold= 3
+PopConcThreshold=0.0000000001 
+CensusFile= '/path/dummy_popfile_64_1_240510_LLC_point.shp'
+CensusPopColumns = ["TotalPop"]
+MortalityRateFile="/path/mortality_india_LLC.shp"
+
