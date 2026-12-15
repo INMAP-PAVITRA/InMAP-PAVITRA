@@ -2,7 +2,7 @@
 
 [![Code check](https://github.com/spatialmodel/inmap/actions/workflows/check.yml/badge.svg)](https://github.com/spatialmodel/inmap/actions/workflows/check.yml) [![Coverage Status](https://coveralls.io/repos/github/spatialmodel/inmap/badge.svg?branch=master)](https://coveralls.io/github/spatialmodel/inmap?branch=master) [![Go Reference](https://pkg.go.dev/badge/github.com/spatialmodel/inmap.svg)](https://pkg.go.dev/github.com/spatialmodel/inmap) [![Go Report Card](https://goreportcard.com/badge/github.com/spatialmodel/inmap)](https://goreportcard.com/report/github.com/spatialmodel/inmap)
 
-Visit the InMAP-PAVITRA website at [https://inmap.run](https://pavitra.org/pavitramodel#resource)!
+Visit the InMAP-PAVITRA website at [https://inmap-pavitra.run](https://pavitra.org/)!
 
 ## About InMAP-PAVITRA
 
