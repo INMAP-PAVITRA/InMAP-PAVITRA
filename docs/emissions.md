@@ -12,7 +12,7 @@ There are currently three ways to specify emissions, which we will describe here
 Users can use any combination of these three methods to specify emissions for a simulation, and all specified emissions will be combined together.
 The examples below all assume that configuration is specified in a configuration file, but command line arguments or environment variables can be used with minimal changes as described [here](run_config.html).
 
-Fully-working example configuration files with different emissions types are available [here](https://github.com/spatialmodel/inmap/tree/master/cmd/inmap)
+Fully-working example configuration files with different emissions types are available [here](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA/tree/master/cmd/inmap)
 
 ### Emissions shapefiles
 
