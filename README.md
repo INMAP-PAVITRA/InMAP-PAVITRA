@@ -97,4 +97,11 @@ Information on how to run the preprocessor is [here](docs/cmd/inmap_preproc.md),
 
 This repository contains data and code from a multi-institute collaboration. Licensing and sharing terms are under discussion. Please do not distribute without permission.
 
+## Contact and Support
+
+For technical assistance, model-related queries, and further information about InMAP-PAVITRA, please contact:
+
+- **Email:** [pavitra.iitb@gmail.com](mailto:pavitra.iitb@gmail.com)
+- **Website:** [https://pavitra.org/](https://pavitra.org/)
+
 © PAVITRA Project.
