@@ -30,8 +30,10 @@ You can also compile InMAP-PAVITRA from its source code. The instructions here a
 
 	``` bash
 	git clone https://github.com/INMAP-PAVITRA/InMAP-PAVITRA.git # Download the code.
-	cd InMAP-PAVITRA-main # Move into the InMAP-PAVITRA directory
-	GO111MODULE=on go build ./cmd/inmap # Compile the InMAP-PAVITRA executable.
+	cd InMAP-PAVITRA # Move into the InMAP-PAVITRA directory
+	GO111MODULE=on go build ./cmd/inmap 
+ 	ls -l ./inmap # Compile the InMAP-PAVITRA executable.
+ 	./inmap run steady # Run a test to make sure InMAP is installed correctly
 	```
 
 	There should now be a file named `inmap` or `inmap.exe` in the current dirctory. This is the inmap executable file. It can be copied or moved to any directory of your choosing and run as described below in "Running InMAP-PAVITRA".
