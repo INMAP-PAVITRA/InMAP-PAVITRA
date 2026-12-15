@@ -8,8 +8,8 @@ Visit the InMAP-PAVITRA website at [https://inmap-pavitra.run](https://pavitra.o
 
 InMAP-PAVITRA is a multi-scale emissions-to-health impact model for fine particulate matter (PM<sub>2.5</sub>) that mechanistically evaluates air quality and health benefits of perturbations to baseline emissions. A main simplification of InMAP compared to a comprehensive chemical transport model is that it does so on an annual-average basis rather than the highly time-resolved performance of a full CTM. The model incorporates annual-average parameters (e.g. transport, deposition, and reaction rates) from the a chemical transport model. Grid-cell size varies as shown in Figure 1, ranging from smaller grid cells in urban areas to larger grid cells in rural areas. This variable resolution grid is used to simulate population exposures to PM<sub>2.5</sub> with high spatial resolution while minimizing computational expense.
 
-![alt tag](fig1.png?raw=true)
-Figure 1: InMAP-PAVITRA spatial discretization of the model domain into variable resolution grid cells. Left panel: full domain; right panel: a small section of the domain centered on the city of Los Angeles.
+![alt tag](fig_2.png?raw=true)
+Figure 1: InMAP-PAVITRA spatial discretization of the model domain into variable resolution grid cells. Left panel: full domain; right panel: a zoomed-in view of the Mumbai Metropolitan Region (MMR), located in the state of Maharashtra, India.
 
 
 ## Getting InMAP-PAVITRA
