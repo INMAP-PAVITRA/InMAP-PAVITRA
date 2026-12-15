@@ -4,19 +4,21 @@ title: InMAP Quickstart
 sidebar_label: Quickstart
 ---
 
-## About InMAP
+## About InMAP-PAVITRA
 
-InMAP is a multi-scale emissions-to-health impact model for fine particulate matter (PM<sub>2.5</sub>) that mechanistically evaluates air quality and health benefits of perturbations to baseline emissions. A main simplification of InMAP compared to a comprehensive chemical transport model is that it does so on an annual-average basis rather than the highly time-resolved performance of a full CTM. The model incorporates annual-average parameters (e.g. transport, deposition, and reaction rates) from the a chemical transport model. Grid-cell size varies as shown in Figure 1, ranging from smaller grid cells in urban areas to larger grid cells in rural areas. This variable resolution grid is used to simulate population exposures to PM<sub>2.5</sub> with high spatial resolution while minimizing computational expense.
+<p align="justify">
+InMAP-PAVITRA is a reduced complexity air quality model based on InMAP with an India-specific optimized model configuration. As with other air quality models, it converts input emissions into annual PM<sub>2.5</sub> concentration using preprocessed meteorology and chemistry. It supports variable resolution grids allocating finer grid sizes where the population is denser. Grid-cell size varies as shown in Figure 1, ranging from smaller grid cells in urban areas to larger grid cells in rural areas. This variable resolution grid is used to simulate population exposures to PM<sub>2.5</sub> with high spatial resolution while minimizing computational expense.
+</p>
 
-![alt tag](/img/fig1.png)
-Figure 1: InMAP spatial discretization of the model domain into variable resolution grid cells. Center panel: full domain; outer panels: small sections of the domain centered on urban areas.
+![alt tag](./docs/fig_2.jpg?raw=true)
+Figure 1: InMAP-PAVITRA spatial discretization of the model domain into variable resolution grid cells. Left panel: full domain; right panel: a zoomed-in view of the Mumbai Metropolitan Region (MMR), located in the state of Maharashtra, India.
 
 
-## Getting InMAP
+## Getting InMAP-PAVITRA
 
 Go to [releases](https://github.com/spatialmodel/inmap/releases) to download the most recent release for your type of computer. For Mac systems, download the file with "darwin" in the name. You will need both the executable program and the input data ("evaldata_vX.X.X.zip"). All of the versions of the program are labeled "amd64" to denote that they are for 64-bit processors (i.e., all relatively recent notebook and desktop computers). It doesn't matter whether your computer processor is made by AMD or another brand, it should work either way.
 
-## Running InMAP
+## Running InMAP-PAVITRA
 
 1. Make sure that you have downloaded the InMAP input data files: `evaldata_vX.X.X.zip` from the [InMAP release page](https://github.com/spatialmodel/inmap/releases), where X.X.X corresponds to a version number. The data files may need to be downloaded from a separate link included in the release information rather than directly from the release page.
 
