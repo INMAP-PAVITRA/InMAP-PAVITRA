@@ -1,6 +1,6 @@
 # Release checklist
 
-This file contains a checklist for steps to take to release a new version of InMAP.
+This file contains a checklist for steps to take to release a new version of InMAP-PAVITRA.
 
 1. Update the version number in `framework.go`.
 
