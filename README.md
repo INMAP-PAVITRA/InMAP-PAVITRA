@@ -12,13 +12,13 @@ InMAP-PAVITRA is a multi-scale emissions-to-health impact model for fine particu
 Figure 1: InMAP-PAVITRA spatial discretization of the model domain into variable resolution grid cells. Left panel: full domain; right panel: a small section of the domain centered on the city of Los Angeles.
 
 
-## Getting InMAP
+## Getting InMAP-PAVITRA
 
 Go to [releases](https://github.com/spatialmodel/inmap/releases) to download the most recent release for your type of computer. For Mac systems, download the file with "darwin" in the name. You will need both the executable program and the input data ("evaldata_vX.X.X.zip"). All of the versions of the program are labeled "amd64" to denote that they are for 64-bit processors (i.e., all relatively recent notebook and desktop computers). It doesn't matter whether your computer processor is made by AMD or another brand, it should work either way.
 
 ### Compiling from source
 
-You can also compile InMAP from its source code. The instructions here are specific to Linux or Mac computers; other systems should work with minor changes to the commands below. Refer [here](http://golang.org/doc/install#requirements) for a list of theoretically supported systems.
+You can also compile InMAP-PAVITRA from its source code. The instructions here are specific to Linux or Mac computers; other systems should work with minor changes to the commands below. Refer [here](http://golang.org/doc/install#requirements) for a list of theoretically supported systems.
 
 1. Install the [Go compiler](http://golang.org/doc/install), version 1.11 or higher. Make sure you install the correct version (64 bit) for your system. It may be useful to go through one of the tutorials to make sure the compiler is correctly installed.
 
@@ -27,22 +27,22 @@ You can also compile InMAP from its source code. The instructions here are speci
 4. Download and install the main program:
 
 	``` bash
-	git clone https://github.com/spatialmodel/inmap.git # Download the code.
-	cd inmap # Move into the InMAP directory
-	GO111MODULE=on go build ./cmd/inmap # Compile the InMAP executable.
+	git clone https://github.com/INMAP-PAVITRA/InMAP-PAVITRA.git # Download the code.
+	cd InMAP-PAVITRA-main # Move into the InMAP-PAVITRA directory
+	GO111MODULE=on go build ./cmd/inmap # Compile the InMAP-PAVITRA executable.
 	```
 
-	There should now be a file named `inmap` or `inmap.exe` in the current dirctory. This is the inmap executable file. It can be copied or moved to any directory of your choosing and run as described below in "Running InMAP".
+	There should now be a file named `inmap` or `inmap.exe` in the current dirctory. This is the inmap executable file. It can be copied or moved to any directory of your choosing and run as described below in "Running InMAP-PAVITRA".
 
 5. Optional: run the tests:
 
 	``` bash
-	cd /path/to/inmap # Move to the directory where InMAP is downloaded,
+	cd /path/to/inmap # Move to the directory where InMAP-PAVITRA is downloaded,
 	# if you are not already there.
 	GO111MODULE=on go test ./... -short
 	```
 
-## Running InMAP
+## Running InMAP-PAVITRA
 
 1. Make sure that you have downloaded the InMAP input data files: `evaldata_vX.X.X.zip` from the [InMAP release page](https://github.com/spatialmodel/inmap/releases), where X.X.X corresponds to a version number. The data files may need to be downloaded from a separate link included in the release information rather than directly from the release page.
 
@@ -68,7 +68,7 @@ You can also compile InMAP from its source code. The instructions here are speci
 
 	There is a complete list of built-in variables [here](docs/output_options.md). Some examples include:
 	* Pollutant concentrations in units of μg m<sup>-3</sup>:
-	  * VOC (`VOC`)
+	  	* VOC (`VOC`)
 		* NO<sub>x</sub> (`NOx`)
 		* NH<sub>3</sub> (`NH3`)
 		* SO<sub>x</sub> (`SOx`)
@@ -101,4 +101,3 @@ The InMAP package is split into an executable program and an application program
 ## Hi there 👋
 
 This repository contains data and code from a multi-institute collaboration. Licensing and sharing terms are under discussion. Please do not distribute without permission.
->>>>>>> b2efaaa0e4ff9f84ff799714adde5a64948ef647
