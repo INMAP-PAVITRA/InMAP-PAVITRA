@@ -4,7 +4,7 @@ title: Emissions
 sidebar_label: Emissions
 ---
 
-## InMAP emissions
+## InMAP-PAVITRA emissions
 
 Any InMAP simulation will require input emissions, which will need to be specified by the user.
 InMAP is a steady-state, annual average model, so it requires annual-total or annual-average emissions to be input.
