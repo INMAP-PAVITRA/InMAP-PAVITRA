@@ -16,7 +16,9 @@ Figure 1: InMAP-PAVITRA spatial discretization of the model domain into variable
 
 ## Getting InMAP-PAVITRA
 
+<p align="justify">
 Go to [releases](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA) to download the most recent release for your type of computer. For Mac systems, download the file with "darwin" in the name. You will need both the executable program and the input data ("evaldata_vX.X.X.zip"). All of the versions of the program are labeled "amd64" to denote that they are for 64-bit processors (i.e., all relatively recent notebook and desktop computers). It doesn't matter whether your computer processor is made by AMD or another brand, it should work either way.
+</p>
 
 ### Compiling from source
 
@@ -48,9 +50,9 @@ You can also compile InMAP-PAVITRA from its source code. The instructions here a
 
 ## Running InMAP-PAVITRA
 
-1. Make sure that you have downloaded the InMAP-PAVITRA input data files: `evaldata_vX.X.X.zip` from the [InMAP release page](https://github.com/spatialmodel/inmap/releases), where X.X.X corresponds to a version number. The data files may need to be downloaded from a separate link included in the release information rather than directly from the release page.
+1. Make sure that you have downloaded the InMAP-PAVITRA input data files: `evaldata_vX.X.X.zip` from the [InMAP-PAVITRA page](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA), where X.X.X corresponds to a version number. The data files may need to be downloaded from a separate link included in the release information rather than directly from the release page.
 
-3. Create an emissions scenario or use one of the evaluation emissions datasets available in the `evaldata_vX.X.X.zip` files on the [InMAP-PAVITRA release page](https://github.com/spatialmodel/inmap/releases). Emissions files should be in [shapefile](http://en.wikipedia.org/wiki/Shapefile) format where the attribute columns correspond to the names of emitted pollutants. The acceptable pollutant names are
+3. Create an emissions scenario or use one of the evaluation emissions datasets available in the `evaldata_vX.X.X.zip` files on the [InMAP-PAVITRA page](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA). Emissions files should be in [shapefile](http://en.wikipedia.org/wiki/Shapefile) format where the attribute columns correspond to the names of emitted pollutants. The acceptable pollutant names are
 `VOC`, `NOx`, `NH3`, `SOx`, and `PM2_5`. Emissions units can be specified in the configuration file (discussed below) and can be short tons per year,  kilograms per year, or micrograms per second. The model can handle multiple input emissions files, and emissions can be either elevated or ground level. Files with elevated emissions need to have attribute columns labeled "height", "diam", "temp", and "velocity" containing stack information in units of m, m, K, and m/s, respectively. Emissions will be allocated from the geometries in the shape file to the InMAP-PAVITRA computational grid.
 
 1. Make a copy of the [configuration file template](eval/nei2005Config.toml) and edit it if desired, keeping in mind that you will either need to set the `evaldata` environment variable to the directory you downloaded the evaluation data to, or replace all instances of `${evaldata}` in the configuration file with the path to that directory. You must also ensure that the directory `OutputFile` is to go in exists. Refer to the documentation [here](docs/cmd/inmap.md) for information about other configuration options. The configuration file is a text file in [TOML](https://github.com/toml-lang/toml) format, and any changes made to the file will need to conform to that format or the model will not run correctly and will produce an error.
@@ -58,7 +60,7 @@ You can also compile InMAP-PAVITRA from its source code. The instructions here a
 2. Run the program:
 
 		inmapXXX run steady --config=/path/to/configfile.toml
-	where `inmapXXX` is replaced with the executable file that you [downloaded](https://github.com/spatialmodel/inmap/releases). For some systems you may need to type `./inmapXXX` instead. If you compiled the program from source, the command will just be `inmap` for Linux or Mac systems and `inmap.exe` for Windows systems.
+	where `inmapXXX` is replaced with the executable file that you [downloaded](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA). For some systems you may need to type `./inmapXXX` instead. If you compiled the program from source, the command will just be `inmap` for Linux or Mac systems and `inmap.exe` for Windows systems.
 
 	The above command runs the model in the most typical mode. For alternative run modes and other command options refer [here](docs/cmd/inmap.md).
 
@@ -83,9 +85,11 @@ You can also compile InMAP-PAVITRA from its source code. The instructions here a
 
 ### Running the preprocessor
 
+<p align="justify">
 InMAP-PAVITRA includes a preprocessor to convert chemical transport model (CTM) output into InMAP-PAVITRA meteorology and baseline chemistry input data.
-Unlike the main InMAP-PAVITRA model, the preprocessor only needs to be run once for each spatiotemporal domain. Users that would like to use a different spatial or temporal domain than what is included with the InMAP-PAVITRA download can obtain CTM output for that domain and run the preprocessor themselves. The WRF-Chem and GEOS-Chem CTMs are currently supported.
+Unlike the main InMAP model, the preprocessor only needs to be run once for each spatiotemporal domain. Users that would like to use a different spatial or temporal domain than what is included with the InMAP-PAVITRA download can obtain CTM output for that domain and run the preprocessor themselves. The WRF-Chem and GEOS-Chem CTMs are currently supported.
 Information on how to run the preprocessor is [here](docs/cmd/inmap_preproc.md), and information regarding preprocessor configuration is [here](https://godoc.org/github.com/spatialmodel/inmap/inmaputil#ConfigData.Preproc).
+</p>
 
 ## Hi there 👋
 
