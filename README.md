@@ -16,9 +16,7 @@ Figure 1: InMAP-PAVITRA spatial discretization of the model domain into variable
 
 ## Getting InMAP-PAVITRA
 
-<p align="justify">
 Go to [releases](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA) to download the most recent release for your type of computer. For Mac systems, download the file with "darwin" in the name. You will need both the executable program and the input data ("evaldata_vX.X.X.zip"). All of the versions of the program are labeled "amd64" to denote that they are for 64-bit processors (i.e., all relatively recent notebook and desktop computers). It doesn't matter whether your computer processor is made by AMD or another brand, it should work either way.
-</p>
 
 ### Compiling from source
 
