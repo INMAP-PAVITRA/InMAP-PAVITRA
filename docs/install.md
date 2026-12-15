@@ -4,9 +4,9 @@ title: InMAP Installation
 sidebar_label: Installation
 ---
 
-## Getting InMAP
+## Getting InMAP-PAVITRA
 
-Go to [releases](https://github.com/spatialmodel/inmap/releases) to download the most recent release for your type of computer. For Mac systems, download the file with "darwin" in the name. You will need both the executable program and the input data ("evaldata_vX.X.X.zip"). All of the versions of the program are labeled "amd64" to denote that they are for 64-bit processors (i.e., all relatively recent notebook and desktop computers). It doesn't matter whether your computer processor is made by AMD or another brand, it should work either way.
+Go to [releases](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA) to download the most recent release for your type of computer. For Mac systems, download the file with "darwin" in the name. You will need both the executable program and the input data ("evaldata_vX.X.X.zip"). All of the versions of the program are labeled "amd64" to denote that they are for 64-bit processors (i.e., all relatively recent notebook and desktop computers). It doesn't matter whether your computer processor is made by AMD or another brand, it should work either way.
 
 ### Compiling from source
 
@@ -19,12 +19,13 @@ You can also compile InMAP from its source code. The instructions here are speci
 4. Download and install the main program:
 
 	``` bash
-	git clone https://github.com/spatialmodel/inmap.git # Download the code.
-	cd inmap # Move into the InMAP directory
-	go build ./cmd/inmap # Compile the InMAP executable.
+	git clone https://github.com/INMAP-PAVITRA/InMAP-PAVITRA.git # Download the code.
+	cd InMAP-PAVITRA # Move into the InMAP-PAVITRA directory
+	GO111MODULE=on go build ./cmd/inmap 
+ 	ls -l ./inmap # Compile the InMAP-PAVITRA executable.
 	```
 
-	There should now be a file named `inmap` or `inmap.exe` in the current dirctory. This is the inmap executable file. It can be copied or moved to any directory of your choosing and run as described below in "Running InMAP".
+	There should now be a file named `inmap` or `inmap.exe` in the current dirctory. This is the inmap executable file. It can be copied or moved to any directory of your choosing and run as described below in "Running InMAP-PAVITRA". Detailed instructions to run the model are provided in the user guide [here](https://pavitra.org/assets/images/Doc/InMAP-PAVITRA%20Model%20User%20Guide_Public%20Release_Jun%202026.pdf).
 
 5. Optional: run the tests:
 
