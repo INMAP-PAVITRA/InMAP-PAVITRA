@@ -12,7 +12,7 @@ A reduced-form air quality model.
 
 InMAP is a reduced-form air quality model for fine particulate matter (PM2.5).
 Use the subcommands specified below to access the model functionality.
-Additional information is available at http://inmap.spatialmodel.com.
+Additional information is available at https://pavitra.org/
 
 Refer to the subcommand documentation for configuration options and default settings.
 Configuration can be changed by using a configuration file (and providing the
@@ -25,7 +25,7 @@ Refer to https://github.com/spf13/viper for additional configuration information
 ### Options
 
 ```
-      --config string   config specifies the configuration file location.
+  --config string   config specifies the configuration file location.
   -h, --help            help for inmap
 ```
 
