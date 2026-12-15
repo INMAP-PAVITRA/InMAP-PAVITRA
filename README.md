@@ -16,7 +16,7 @@ Figure 1: InMAP-PAVITRA spatial discretization of the model domain into variable
 
 ## Getting InMAP-PAVITRA
 
-Go to [releases](https://github.com/spatialmodel/inmap/releases) to download the most recent release for your type of computer. For Mac systems, download the file with "darwin" in the name. You will need both the executable program and the input data ("evaldata_vX.X.X.zip"). All of the versions of the program are labeled "amd64" to denote that they are for 64-bit processors (i.e., all relatively recent notebook and desktop computers). It doesn't matter whether your computer processor is made by AMD or another brand, it should work either way.
+Go to [releases](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA) to download the most recent release for your type of computer. For Mac systems, download the file with "darwin" in the name. You will need both the executable program and the input data ("evaldata_vX.X.X.zip"). All of the versions of the program are labeled "amd64" to denote that they are for 64-bit processors (i.e., all relatively recent notebook and desktop computers). It doesn't matter whether your computer processor is made by AMD or another brand, it should work either way.
 
 ### Compiling from source
 
@@ -36,7 +36,7 @@ You can also compile InMAP-PAVITRA from its source code. The instructions here a
  	./inmap run steady # Run a test to make sure InMAP is installed correctly
 	```
 
-	There should now be a file named `inmap` or `inmap.exe` in the current dirctory. This is the inmap executable file. It can be copied or moved to any directory of your choosing and run as described below in "Running InMAP-PAVITRA".
+	There should now be a file named `inmap` or `inmap.exe` in the current dirctory. This is the inmap executable file. It can be copied or moved to any directory of your choosing and run as described below in "Running InMAP-PAVITRA". Detailed instructions to run the model are provided in the user guide [here](https://pavitra.org/assets/images/Doc/InMAP-PAVITRA%20Model%20User%20Guide_Public%20Release_Jun%202026.pdf).
 
 5. Optional: run the tests:
 
