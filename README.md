@@ -10,7 +10,7 @@ Visit the InMAP-PAVITRA website at [https://inmap-pavitra.run](https://pavitra.o
 InMAP-PAVITRA is a reduced complexity air quality model based on InMAP with an India-specific optimized model configuration. As with other air quality models, it converts input emissions into annual PM<sub>2.5</sub> concentration using preprocessed meteorology and chemistry. It supports variable resolution grids allocating finer grid sizes where the population is denser. Grid-cell size varies as shown in Figure 1, ranging from smaller grid cells in urban areas to larger grid cells in rural areas. This variable resolution grid is used to simulate population exposures to PM<sub>2.5</sub> with high spatial resolution while minimizing computational expense.
 </p>
 
-### Key Features of InMAP-PAVITRA
+## Key Features of InMAP-PAVITRA
 
 - **Atmospheric Rate Simplification:** Simplified atmospheric processes for computationally efficient air quality simulations.
 - **Frozen Grid Modification:** Fixed variable-resolution grid for consistent emission scenario assessments.
@@ -24,7 +24,7 @@ Figure 1: InMAP-PAVITRA spatial discretization of the model domain into variable
 
 Go to [releases](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA) to download the most recent release for your type of computer. For Mac systems, download the file with "darwin" in the name. You will need both the executable program and the input data ("evaldata_vX.X.X.zip"). All of the versions of the program are labeled "amd64" to denote that they are for 64-bit processors (i.e., all relatively recent notebook and desktop computers). It doesn't matter whether your computer processor is made by AMD or another brand, it should work either way.
 
-### Compiling from source
+## Compiling from source
 
 You can also compile InMAP-PAVITRA from its source code. The instructions here are specific to Linux or Mac computers; other systems should work with minor changes to the commands below. Refer [here](http://golang.org/doc/install#requirements) for a list of theoretically supported systems.
 
@@ -87,15 +87,15 @@ You can also compile InMAP-PAVITRA from its source code. The instructions here a
 	* Populations of different demographic subgroups are in units of people per grid cell. The included populations may vary depending on input data, but in the default dataset as of this writing the groups included are:
 	  * total population (`TotalPop`)
 
-### Running the preprocessor
+## Running the preprocessor
 
 InMAP-PAVITRA includes a preprocessor to convert chemical transport model (CTM) output into InMAP-PAVITRA meteorology and baseline chemistry input data.
 Unlike the main InMAP model, the preprocessor only needs to be run once for each spatiotemporal domain. Users that would like to use a different spatial or temporal domain than what is included with the InMAP-PAVITRA download can obtain CTM output for that domain and run the preprocessor themselves. The WRF-Chem and GEOS-Chem CTMs are currently supported.
 Information on how to run the preprocessor is [here](docs/cmd/inmap_preproc.md), and information regarding preprocessor configuration is [here](https://godoc.org/github.com/spatialmodel/inmap/inmaputil#ConfigData.Preproc).
 
-## Hi there 👋
+## Licensing and Data Sharing
 
-This repository contains data and code from a multi-institute collaboration. Licensing and sharing terms are under discussion. Please do not distribute without permission.
+This repository contains data and code from a multi-institute collaboration under the PAVITRA Project. Licensing and sharing terms are under discussion. Please do not distribute without permission.
 
 ## Contact and Support
 
