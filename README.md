@@ -89,8 +89,7 @@ You can also compile InMAP-PAVITRA from its source code. The instructions here a
 
 ## Running the Preprocessor
 
-The InMAP-PAVITRA preprocessor converts Chemical Transport Model (CTM) outputs into meteorological and baseline atmospheric chemistry inputs required for model simulations.
-Preprocessing is required only once for each spatial and temporal domain. Users can configure InMAP-PAVITRA for alternative spatial domains or time periods by preprocessing the corresponding CTM outputs. The preprocessor currently supports **WRF-Chem** and **GEOS-Chem**.
+The InMAP-PAVITRA preprocessor converts Chemical Transport Model (CTM) outputs into meteorological and baseline atmospheric chemistry inputs required for model simulations. Preprocessing is required only once for each spatial and temporal domain. Users can configure InMAP-PAVITRA for alternative spatial domains or time periods by preprocessing the corresponding CTM outputs. The preprocessor currently supports **WRF-Chem** and **GEOS-Chem**.
 For detailed instructions, refer to:
 - [Preprocessor User Guide](docs/cmd/inmap_preproc.md)
 - [Preprocessor Configuration](https://godoc.org/github.com/spatialmodel/inmap/inmaputil#ConfigData.Preproc)
