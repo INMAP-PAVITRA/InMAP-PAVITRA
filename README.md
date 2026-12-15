@@ -13,9 +13,7 @@ InMAP-PAVITRA is a reduced complexity air quality model based on InMAP with an I
 ### Key Features of InMAP-PAVITRA
 
 - **Atmospheric Rate Simplification:** Simplified atmospheric processes for computationally efficient air quality simulations.
-
 - **Frozen Grid Modification:** Fixed variable-resolution grid for consistent emission scenario assessments.
-
 - **Indigenous High-Resolution Modelling:** India-specific spatial datasets tailored to regional atmospheric and geographical characteristics.
 
 ![alt tag](fig1.jpg?raw=true)
