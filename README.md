@@ -19,11 +19,6 @@ InMAP-PAVITRA is a reduced complexity air quality model based on InMAP with an I
 ![alt tag](fig1.jpg?raw=true)
 Figure 1: InMAP-PAVITRA spatial discretization of the model domain into variable resolution grid cells. Left panel: full domain; right panel: a zoomed-in view of the Mumbai Metropolitan Region (MMR), located in the state of Maharashtra, India.
 
-
-## Getting InMAP-PAVITRA
-
-Go to [releases](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA) to download the most recent release for your type of computer. For Mac systems, download the file with "darwin" in the name. You will need both the executable program and the input data ("evaldata_vX.X.X.zip"). All of the versions of the program are labeled "amd64" to denote that they are for 64-bit processors (i.e., all relatively recent notebook and desktop computers). It doesn't matter whether your computer processor is made by AMD or another brand, it should work either way.
-
 ## Getting InMAP-PAVITRA
 Download the latest version of InMAP-PAVITRA from the [GitHub Releases](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA/releases) page.
 
