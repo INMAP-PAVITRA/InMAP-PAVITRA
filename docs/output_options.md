@@ -4,7 +4,7 @@ title: Model Variables
 sidebar_label: Model Variables
 ---
 
-# InMAP output options
+# InMAP-PAVITRA output options
 
 This is a list of InMAP output options that can be used in the 'OutputVariables'
 configuration variable.
