@@ -66,10 +66,6 @@ You can also compile InMAP-PAVITRA from its source code. The instructions here a
 
 	Output variables are specified as `OutputVariables` in the configuration file. Each output variable is defined in the configuration file by its name and an expression that can be used to calculate it (in the form VariableName = "Expression"). Output variable names can be chosen by the user, but their corresponding expressions must consist of variables that are understood by InMAP-PAVITRA. Note that output variable names should have a length of 10 characters or less because there is a limit on the allowed length of shapefile field names.
 
-	In the case of a variable that is built into the model, e.g. `WindSpeed`, an acceptable entry in the configuration file would be `WindSpeed = "WindSpeed"`. If double `WindSpeed` is desired as an output variable, an acceptable entry in the configuration file would be `DoubleWind = "WindSpeed*2"`. A user-defined variable such as `DoubleWind` can then appear in an separate expression, e.g. `ExpTwoWind = "exp(DoubleWind)"` where the `DoubleWind` is exponentiated. Note that expressions can include functions such as `exp()`. For more information on the available functions refer to the source code documentation ([here](https://godoc.org/github.com/spatialmodel/inmap#NewOutputter)).
-
-	Output variable expressions are, by default, evaluated within each grid cell. By surrounding an expression with braces ({...}), InMAP-PAVITRA can instead perform summary calculations (evaluating the expression across all grid cells). InMAP-PAVITRA has a built-in function `sum()` that can be used for such grid level calculations. For example, an expression for a variable `NPctWNoLat`, representing the percentage of the total US population that is Non-Latino White, would be `NPctWNoLat = "{sum(WhiteNoLat) / sum(TotalPop)}"`. Only the part of the expression inside of the braces is evaluated at the grid level. `NPctWNoLat` could then be used as a variable in expressions evaluated at the grid cell level, e.g, `WhNoLatDiff = "PctWhNoLat - NPctWNoLat"`, representing the difference between the percentage of the population of each grid cell that is white and the percentage of the total US population that is white.
-
 	There is a complete list of built-in variables [here](docs/output_options.md). Some examples include:
 	* Pollutant concentrations in units of μg m<sup>-3</sup>:
 	  	* VOC (`VOC`)
@@ -84,18 +80,11 @@ You can also compile InMAP-PAVITRA from its source code. The instructions here a
 		* Secondary organic aerosol (`SOA`)
 	* Populations of different demographic subgroups are in units of people per grid cell. The included populations may vary depending on input data, but in the default dataset as of this writing the groups included are:
 	  * total population (`TotalPop`)
-	  * people identifying as Asian (`Asian`), Black (`Black`), Latino (`Latino`), Native American or American Indian (`Native`), and Non-Latino White (`WhiteNoLat`).
-	* Mortality rates for the total population and/or different demographic subgroups, which can be used to perform health impact calculations, are in units of deaths per year per 100,000 people. Each mortality rate is mapped to a unique corresponding population group in the configuration file, e.g. `AllCause = "TotalPop"` or `AsianMort = "Asian"`. Each mortality rate will be weighted by its corresponding population group when mortality rates are allocated to the grid cell level. The included mortality rates may vary depending on input data, but in the default dataset as of this writing baseline mortality rates are included for the following groups:
-		* total poplation (`AllCause`)
-		* people identifying as asian (`AsianMort`), black (`BlackMort`), latino (`LatinoMort`), native american or american indian (`NativeMort`), and non-latino white (`WhNoLMort`).
-	* Numbers of deaths attributable to PM<sub>2.5</sub> in each of the populations are obtained by defining an expression in the configuration file based on the variables `TotalPM25`, the population variable of interest, and the overall or population-specific mortality rate. For example, deaths among the total population could be calculated with the following entry in the configuration file: `TotalPopD = "(exp(log(1.078)/10 * TotalPM25) - 1) * TotalPop * AllCause / 100000"`. Numbers of deaths are measured in units of deaths/year.
 
 ### Running the preprocessor
 
 InMAP-PAVITRA includes a preprocessor to convert chemical transport model (CTM) output into InMAP-PAVITRA meteorology and baseline chemistry input data.
-Unlike the main InMAP-PAVITRA model, the preprocessor only needs to be run once for each spatiotemporal domain.
-Users that would like to use a different spatial or temporal domain than what is included with the InMAP-PAVITRA download can obtain CTM output for that domain and run the preprocessor themselves.
-The WRF-Chem and GEOS-Chem CTMs are currently supported.
+Unlike the main InMAP-PAVITRA model, the preprocessor only needs to be run once for each spatiotemporal domain. Users that would like to use a different spatial or temporal domain than what is included with the InMAP-PAVITRA download can obtain CTM output for that domain and run the preprocessor themselves. The WRF-Chem and GEOS-Chem CTMs are currently supported.
 Information on how to run the preprocessor is [here](docs/cmd/inmap_preproc.md), and information regarding preprocessor configuration is [here](https://godoc.org/github.com/spatialmodel/inmap/inmaputil#ConfigData.Preproc).
 
 ## Hi there 👋
