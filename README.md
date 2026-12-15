@@ -87,11 +87,13 @@ You can also compile InMAP-PAVITRA from its source code. The instructions here a
 	* Populations of different demographic subgroups are in units of people per grid cell. The included populations may vary depending on input data, but in the default dataset as of this writing the groups included are:
 	  * total population (`TotalPop`)
 
-## Running the preprocessor
+## Running the Preprocessor
 
-InMAP-PAVITRA includes a preprocessor to convert chemical transport model (CTM) output into InMAP-PAVITRA meteorology and baseline chemistry input data.
-Unlike the main InMAP model, the preprocessor only needs to be run once for each spatiotemporal domain. Users that would like to use a different spatial or temporal domain than what is included with the InMAP-PAVITRA download can obtain CTM output for that domain and run the preprocessor themselves. The WRF-Chem and GEOS-Chem CTMs are currently supported.
-Information on how to run the preprocessor is [here](docs/cmd/inmap_preproc.md), and information regarding preprocessor configuration is [here](https://godoc.org/github.com/spatialmodel/inmap/inmaputil#ConfigData.Preproc).
+The InMAP-PAVITRA preprocessor converts Chemical Transport Model (CTM) outputs into meteorological and baseline atmospheric chemistry inputs required for model simulations.
+Preprocessing is required only once for each spatial and temporal domain. Users can configure InMAP-PAVITRA for alternative spatial domains or time periods by preprocessing the corresponding CTM outputs. The preprocessor currently supports **WRF-Chem** and **GEOS-Chem**.
+For detailed instructions, refer to:
+- [Preprocessor User Guide](docs/cmd/inmap_preproc.md)
+- [Preprocessor Configuration](https://godoc.org/github.com/spatialmodel/inmap/inmaputil#ConfigData.Preproc)
 
 ## Licensing and Data Sharing
 
