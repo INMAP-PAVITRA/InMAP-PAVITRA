@@ -4,13 +4,13 @@ title: Running and Configuration
 sidebar_label: Running and Configuration
 ---
 
-## Running InMAP
+## Running InMAP-PAVITRA
 
 InMAP can be run by opening a command line terminal and running the command `inmap` followed by any desired subcommands and command-line arguments, as in:
 
     inmap subcommand1 subcommand2 --arg1=x --arg2=y
 
-If InMAP was downloaded from the [releases page](https://github.com/spatialmodel/inmap/releases) as a pre-compiled binary rather than compiled from source, you will need to navigate to the directory that InMAP was downloaded to and run the downloaded file, for example as in:
+If InMAP was downloaded from the [releases page](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA) as a pre-compiled binary rather than compiled from source, you will need to navigate to the directory that InMAP was downloaded to and run the downloaded file, for example as in:
 
     ./inmapX.X.Xlinux-amd64 subcommand1 subcommand2 --arg1=x --arg2=y
 
