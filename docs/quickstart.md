@@ -10,7 +10,7 @@ sidebar_label: Quickstart
 InMAP-PAVITRA is a reduced complexity air quality model based on InMAP with an India-specific optimized model configuration. As with other air quality models, it converts input emissions into annual PM<sub>2.5</sub> concentration using preprocessed meteorology and chemistry. It supports variable resolution grids allocating finer grid sizes where the population is denser. Grid-cell size varies as shown in Figure 1, ranging from smaller grid cells in urban areas to larger grid cells in rural areas. This variable resolution grid is used to simulate population exposures to PM<sub>2.5</sub> with high spatial resolution while minimizing computational expense.
 </p>
 
-![alt tag](../fig_2.jpg?raw=true)
+![alt tag](../fig1.jpg?raw=true)
 Figure 1: InMAP-PAVITRA spatial discretization of the model domain into variable resolution grid cells. Left panel: full domain; right panel: a zoomed-in view of the Mumbai Metropolitan Region (MMR), located in the state of Maharashtra, India.
 
 
