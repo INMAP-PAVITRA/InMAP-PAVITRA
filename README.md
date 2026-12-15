@@ -24,6 +24,13 @@ Figure 1: InMAP-PAVITRA spatial discretization of the model domain into variable
 
 Go to [releases](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA) to download the most recent release for your type of computer. For Mac systems, download the file with "darwin" in the name. You will need both the executable program and the input data ("evaldata_vX.X.X.zip"). All of the versions of the program are labeled "amd64" to denote that they are for 64-bit processors (i.e., all relatively recent notebook and desktop computers). It doesn't matter whether your computer processor is made by AMD or another brand, it should work either way.
 
+## Getting InMAP-PAVITRA
+Download the latest version of InMAP-PAVITRA from the [GitHub Releases](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA/releases) page.
+The following files are required to run the model:
+- **Model executable:** Select the appropriate executable for your operating system (Linux, Windows, or macOS).
+- **Model input data:** Download the corresponding `evaldata_vX.X.X.zip` file containing the required model input datasets.
+Executables labelled `amd64` are compatible with 64-bit Intel and AMD processors. For macOS, select the executable labelled `darwin`.
+
 ## Compiling from source
 
 You can also compile InMAP-PAVITRA from its source code. The instructions here are specific to Linux or Mac computers; other systems should work with minor changes to the commands below. Refer [here](http://golang.org/doc/install#requirements) for a list of theoretically supported systems.
