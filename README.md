@@ -94,9 +94,6 @@ Users that would like to use a different spatial or temporal domain than what is
 The WRF-Chem and GEOS-Chem CTMs are currently supported.
 Information on how to run the preprocessor is [here](docs/cmd/inmap_preproc.md), and information regarding preprocessor configuration is [here](https://godoc.org/github.com/spatialmodel/inmap/inmaputil#ConfigData.Preproc).
 
-## API
-
-The InMAP package is split into an executable program and an application programming interface (API). The documentation [here](http://godoc.org/github.com/spatialmodel/inmap) shows the functions available in the API and how they work.
 =======
 ## Hi there 👋
 
