@@ -56,6 +56,48 @@ You can also compile InMAP-PAVITRA from its source code. The instructions here a
 	GO111MODULE=on go test ./... -short
 	```
 
+## Compiling from Source
+
+InMAP-PAVITRA can be compiled directly from its source code. The following instructions are intended for Linux and macOS. Other operating systems may require minor modifications.
+
+### 1. Install prerequisites
+
+- **[Go](https://go.dev/doc/install):** Version 1.11 or higher. Install the appropriate version for your system.
+- **[Git](https://git-scm.com/):** Required to download the source code.
+
+### 2. Download and compile InMAP-PAVITRA
+
+Clone the repository and compile the model using the following commands:
+
+```bash
+# Clone the repository
+git clone https://github.com/INMAP-PAVITRA/InMAP-PAVITRA.git
+
+# Navigate to the repository
+cd InMAP-PAVITRA
+
+# Compile the model
+GO111MODULE=on go build ./cmd/inmap
+
+# Verify the executable
+ls -l ./inmap
+
+# Check the installation
+./inmap --help
+```
+
+Successful compilation generates an executable named `inmap` in the current directory. The executable can be moved to a directory of your choice and used as described in the [Running InMAP-PAVITRA](#running-inmap-pavitra) section.
+
+For detailed model setup, configuration, and execution instructions, refer to the [InMAP-PAVITRA Model User Guide](https://pavitra.org/assets/images/Doc/InMAP-PAVITRA%20Model%20User%20Guide_Public%20Release_Jun%202026.pdf).
+
+### 3. Run tests (Optional)
+
+To verify the model implementation, run the following command from the repository directory:
+
+```bash
+GO111MODULE=on go test ./... -short
+```
+
 ## Running InMAP-PAVITRA
 
 1. Make sure that you have downloaded the InMAP-PAVITRA input data files: `evaldata_vX.X.X.zip` from the [InMAP-PAVITRA page](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA), where X.X.X corresponds to a version number. The data files may need to be downloaded from a separate link included in the release information rather than directly from the release page.
