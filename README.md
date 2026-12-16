@@ -28,34 +28,6 @@ The following files are required to run the model:
 
 Executables labelled `amd64` are compatible with 64-bit Intel and AMD processors. For macOS, select the executable labelled `darwin`.
 
-## Compiling from source
-
-You can also compile InMAP-PAVITRA from its source code. The instructions here are specific to Linux or Mac computers; other systems should work with minor changes to the commands below. Refer [here](http://golang.org/doc/install#requirements) for a list of theoretically supported systems.
-
-1. Install the [Go compiler](http://golang.org/doc/install), version 1.11 or higher. Make sure you install the correct version (64 bit) for your system. It may be useful to go through one of the tutorials to make sure the compiler is correctly installed.
-
-3. Install the [git](http://git-scm.com/) version control program, if it is are not already installed.
-
-4. Download and install the main program:
-
-	``` bash
-	git clone https://github.com/INMAP-PAVITRA/InMAP-PAVITRA.git # Download the code.
-	cd InMAP-PAVITRA # Move into the InMAP-PAVITRA directory
-	GO111MODULE=on go build ./cmd/inmap 
- 	ls -l ./inmap # Compile the InMAP-PAVITRA executable.
- 	./inmap run steady # Run a test to make sure InMAP is installed correctly
-	```
-
-	There should now be a file named `inmap` or `inmap.exe` in the current dirctory. This is the inmap executable file. It can be copied or moved to any directory of your choosing and run as described below in "Running InMAP-PAVITRA". Detailed instructions to run the model are provided in the user guide [here](https://pavitra.org/assets/images/Doc/InMAP-PAVITRA%20Model%20User%20Guide_Public%20Release_Jun%202026.pdf).
-
-5. Optional: run the tests:
-
-	``` bash
-	cd /path/to/inmap # Move to the directory where InMAP-PAVITRA is downloaded,
-	# if you are not already there.
-	GO111MODULE=on go test ./... -short
-	```
-
 ## Compiling from Source
 
 InMAP-PAVITRA can be compiled directly from its source code. The following instructions are intended for Linux and macOS. Other operating systems may require minor modifications.
