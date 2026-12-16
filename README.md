@@ -24,7 +24,7 @@ Download the latest version of InMAP-PAVITRA from the [GitHub Releases](https://
 
 The following files are required to run the model:
 - **Model executable:** Select the appropriate executable for your operating system (Linux, Windows, or macOS).
-- **Model input data:** Download the corresponding `evaldata_vX.X.X.zip` file containing the required model input datasets.
+- **Model input data:** Download the corresponding [InMAP-PAVITRA Data](https://drive.google.com/drive/folders/1-OA4D8IF2P1fuO57v2eYlW9eX1yaca2a) file containing the required model input datasets.
 
 Executables labelled `amd64` are compatible with 64-bit Intel and AMD processors. For macOS, select the executable labelled `darwin`.
 
