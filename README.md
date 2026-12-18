@@ -30,7 +30,7 @@ Executables labelled `amd64` are compatible with 64-bit Intel and AMD processors
 
 ## Compiling from Source
 
-InMAP-PAVITRA can be compiled directly from its source code. The following instructions are intended for Linux and macOS. Other operating systems may require minor modifications, Detailed installation, configuration, and model execution instructions are available in the [InMAP-PAVITRA Model User Guide](https://pavitra.org/assets/images/Doc/InMAP-PAVITRA%20Model%20User%20Guide_Public%20Release_Jun%202026.pdf).
+InMAP-PAVITRA can be compiled directly from its source code. The following instructions are intended for Linux and macOS. Detailed installation, configuration, and model execution instructions are available in the [InMAP-PAVITRA Model User Guide](https://pavitra.org/assets/images/Doc/InMAP-PAVITRA%20Model%20User%20Guide_Public%20Release_Jun%202026.pdf).
 
 ### 1. Install prerequisites
 
