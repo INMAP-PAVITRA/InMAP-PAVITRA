@@ -72,8 +72,7 @@ GO111MODULE=on go test ./... -short
 
 ## Running InMAP-PAVITRA
 
-1. Download the required model input datasets, including meteorology and chemistry, population, mortality, and emissions data, from the [InMAP-PAVITRA Input Datasets](https://drive.google.com/drive/folders/1-OA4D8IF2P1fuO57v2eYlW9eX1yaca2a) Google Drive folder.
-
+1. Download the required model input datasets, including meteorology and chemistry, population, mortality, and emissions data, from the [InMAP-PAVITRA Input Datasets](https://drive.google.com/drive/folders/1-OA4D8IF2P1fuO57v2eYlW9eX1yaca2a) Google Drive, extract its contents into your local working directory, and update the corresponding input data paths in the `InMAP-PAVITRA.toml` configuration file.
 
 2. Prepare a custom emissions scenario or use the emissions datasets provided in the above folder. Emissions files should be in [shapefile](http://en.wikipedia.org/wiki/Shapefile) format where the attribute columns correspond to the names of emitted pollutants. The acceptable pollutant names are
 `VOC`, `NOx`, `NH3`, `SOx`, and `PM2_5`. Emissions units can be specified in the configuration file (discussed below) and can be short tons per year,  kilograms per year, or micrograms per second. The model can handle multiple input emissions files, and emissions can be either elevated or ground level. Files with elevated emissions need to have attribute columns labeled "height", "diam", "temp", and "velocity" containing stack information in units of m, m, K, and m/s, respectively. Emissions will be allocated from the geometries in the shape file to the InMAP-PAVITRA computational grid.
