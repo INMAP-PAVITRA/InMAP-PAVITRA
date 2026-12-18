@@ -17,7 +17,7 @@ InMAP-PAVITRA is a reduced-complexity air quality model based on InMAP <a href="
 - **Indigenous High-Resolution Modelling:** Integration of high-resolution emission datasets with optimized WRF-Chem meteorological and atmospheric chemistry inputs for India.
 
 ![alt tag](fig1.jpg?raw=true)
-Figure 1: InMAP-PAVITRA spatial discretization of the model domain into variable resolution grid cells. Left panel: full domain; right panel: a zoomed-in view of the Mumbai Metropolitan Region (MMR), located in the state of Maharashtra, India.
+Figure 1: InMAP-PAVITRA spatial discretization of the model domain into variable-resolution grid cells. Left panel: full domain; right panel: a zoomed-in view of the Mumbai Metropolitan Region (MMR), located in the state of Maharashtra, India.
 
 ## Getting InMAP-PAVITRA
 Download the latest version of InMAP-PAVITRA from the [GitHub Releases](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA/releases) page.
@@ -72,10 +72,10 @@ GO111MODULE=on go test ./... -short
 
 ## Running InMAP-PAVITRA
 
-1. Download the required model input datasets, including meteorology and chemistry, population, mortality, and emissions data, from the [InMAP-PAVITRA Input Datasets](https://drive.google.com/drive/folders/1-OA4D8IF2P1fuO57v2eYlW9eX1yaca2a) Google Drive, extract its contents into your local working directory, and update the corresponding input data paths in the `InMAP-PAVITRA.toml` configuration file.
+1. Download the required model input datasets, including meteorology and chemistry, population, mortality, and emissions data, from the [InMAP-PAVITRA Input Datasets](https://drive.google.com/drive/folders/1-OA4D8IF2P1fuO57v2eYlW9eX1yaca2a) Google Drive folder, extract its contents into your local working directory, and update the corresponding input data paths in the `InMAP-PAVITRA.toml` configuration file.
 
 2. Prepare a custom emissions scenario or use the emissions datasets provided in the above folder. Emissions files should be in [shapefile](http://en.wikipedia.org/wiki/Shapefile) format where the attribute columns correspond to the names of emitted pollutants. The acceptable pollutant names are
-`VOC`, `NOx`, `NH3`, `SOx`, and `PM2_5`. Emissions units can be specified in the configuration file (discussed below) and can be short tons per year,  kilograms per year, or micrograms per second. The model can handle multiple input emissions files, and emissions can be either elevated or ground level. Files with elevated emissions need to have attribute columns labeled "height", "diam", "temp", and "velocity" containing stack information in units of m, m, K, and m/s, respectively. Emissions will be allocated from the geometries in the shape file to the InMAP-PAVITRA computational grid.
+`VOC`, `NOx`, `NH3`, `SOx`, and `PM2_5`. Emissions units can be specified in the configuration file (discussed below) and can be short tons per year, kilograms per year, or micrograms per second. The model can handle multiple input emissions files, and emissions can be either elevated or ground level. Files with elevated emissions need to have attribute columns labeled "height", "diam", "temp", and "velocity" containing stack information in units of m, m, K, and m/s, respectively. Emissions will be allocated from the geometries in the shapefile to the InMAP-PAVITRA computational grid.
 
 3. Open and edit the [InMAP-PAVITRA.toml](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA/blob/main/InMAP-PAVITRA.toml) configuration file located in the repository's root directory. Update the input data paths, emissions files, output directory, and required output variables.
 
@@ -92,7 +92,7 @@ GO111MODULE=on go test ./... -short
    ```
 	Replace `/path/to/InMAP-PAVITRA.toml` with the actual path to your configuration file.
 
-5. View the program output. The output files are in [shapefile](http://en.wikipedia.org/wiki/Shapefile) format which can be viewed in most GIS programs. One free GIS program is [QGIS](http://www.qgis.org/). By default, the InMAP-PAVITRA only outputs ground-level, but this can be changed using the configuration file.
+5. View the program output. The output files are in [shapefile](http://en.wikipedia.org/wiki/Shapefile) format which can be viewed in most GIS programs. One free GIS program is [QGIS](http://www.qgis.org/). By default, InMAP-PAVITRA generates ground-level outputs, but this can be changed using the configuration file.
 
 	Output variables are specified as `OutputVariables` in the configuration file. Each output variable is defined in the configuration file by its name and an expression that can be used to calculate it (in the form VariableName = "Expression"). Output variable names can be chosen by the user, but their corresponding expressions must consist of variables that are understood by InMAP-PAVITRA. Note that output variable names should have a length of 10 characters or less because there is a limit on the allowed length of shapefile field names.
 
@@ -109,7 +109,7 @@ GO111MODULE=on go test ./... -short
 		* Particulate ammonium (`pNH4`)
 		* Secondary organic aerosol (`SOA`)
 	* Populations of different demographic subgroups are in units of people per grid cell. The included populations may vary depending on input data, but in the default dataset as of this writing the groups included are:
-	  * total population (`TotalPop`)
+	  * Total population (`TotalPop`)
 
 ## Running the Preprocessor
 
