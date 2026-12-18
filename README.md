@@ -34,7 +34,7 @@ InMAP-PAVITRA can be compiled directly from its source code. The following instr
 
 ### 1. Install prerequisites
 
-- **[Go](https://go.dev/doc/install):** Version 1.11 or higher. Install the appropriate version for your system.
+- **[Go](https://go.dev/doc/install):** Version v1.21.1 or higher. Install the appropriate version for your system.
 - **[Git](https://git-scm.com/):** Required to download the source code.
 
 ### 2. Download and compile InMAP-PAVITRA
