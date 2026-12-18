@@ -7,7 +7,7 @@ Visit the InMAP-PAVITRA website at [https://inmap-pavitra.run](https://pavitra.o
 ## About InMAP-PAVITRA
 
 <p align="justify">
-InMAP-PAVITRA is a reduced-complexity air quality model based on InMAP (<a href="https://doi.org/10.1371/journal.pone.0176131">Tessum et al., 2017</a>), developed and optimized for India. The model estimates annual-average PM<sub>2.5</sub> concentrations from emission inputs using preprocessed meteorological and atmospheric chemistry data. It incorporates an optimized variable-resolution computational grid ranging from 1 km to 64 km, with spatial refinement based on pollutant concentration and population thresholds, as illustrated in Figure 1. The model enables rapid assessment of marginal changes in annual PM<sub>2.5</sub> concentrations with minimal computational expense.
+InMAP-PAVITRA is a reduced-complexity air quality model based on InMAP <a href="https://doi.org/10.1371/journal.pone.0176131" target="_blank" rel="noopener noreferrer">(Tessum et al., 2017)</a>, developed and optimized for India. The model estimates annual-average PM<sub>2.5</sub> concentrations from emission inputs using preprocessed meteorological and atmospheric chemistry data. It incorporates an optimized variable-resolution computational grid ranging from 1 km to 64 km, with spatial refinement based on pollutant concentration and population thresholds, as illustrated in Figure 1. The model enables rapid assessment of marginal changes in annual PM<sub>2.5</sub> concentrations with minimal computational expense.
 </p>
 
 ## Key Features of InMAP-PAVITRA
