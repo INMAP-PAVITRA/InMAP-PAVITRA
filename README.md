@@ -96,7 +96,7 @@ GO111MODULE=on go test ./... -short
 
 	Output variables are specified as `OutputVariables` in the configuration file. Each output variable is defined in the configuration file by its name and an expression that can be used to calculate it (in the form VariableName = "Expression"). Output variable names can be chosen by the user, but their corresponding expressions must consist of variables that are understood by InMAP-PAVITRA. Note that output variable names should have a length of 10 characters or less because there is a limit on the allowed length of shapefile field names.
 
-	Examples of model output variables are listed below. The complete list is available in the [Output Variable Documentation](docs/output_options.md):
+	Model output variables include the following. For a complete list, refer to the [Output Variable Documentation](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA/blob/main/docs/output_options.md).
 	* Pollutant concentrations in units of μg m<sup>-3</sup>:
 	  	* VOC (`VOC`)
 		* NO<sub>x</sub> (`NOx`)
