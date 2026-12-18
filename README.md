@@ -30,7 +30,7 @@ Executables labelled `amd64` are compatible with 64-bit Intel and AMD processors
 
 ## Compiling from Source
 
-InMAP-PAVITRA can be compiled directly from its source code. The following instructions are intended for Linux and macOS. Other operating systems may require minor modifications, refer to the [InMAP-PAVITRA Model User Guide](https://pavitra.org/assets/images/Doc/InMAP-PAVITRA%20Model%20User%20Guide_Public%20Release_Jun%202026.pdf).
+InMAP-PAVITRA can be compiled directly from its source code. The following instructions are intended for Linux and macOS. Other operating systems may require minor modifications, Detailed installation, configuration, and model execution instructions are available in the [InMAP-PAVITRA Model User Guide](https://pavitra.org/assets/images/Doc/InMAP-PAVITRA%20Model%20User%20Guide_Public%20Release_Jun%202026.pdf).
 
 ### 1. Install prerequisites
 
@@ -60,7 +60,7 @@ ls -l ./inmap
 
 Successful compilation generates an executable named `inmap` in the current directory. The executable can be moved to a directory of your choice and used as described in the [Running InMAP-PAVITRA](#running-inmap-pavitra) section.
 
-For detailed model setup, configuration, and execution instructions, refer to the [InMAP-PAVITRA Model User Guide](https://pavitra.org/assets/images/Doc/InMAP-PAVITRA%20Model%20User%20Guide_Public%20Release_Jun%202026.pdf).
+Detailed installation, configuration, and model execution instructions are available in the [InMAP-PAVITRA Model User Guide](https://pavitra.org/assets/images/Doc/InMAP-PAVITRA%20Model%20User%20Guide_Public%20Release_Jun%202026.pdf).
 
 ### 3. Run tests (Optional)
 
@@ -77,7 +77,7 @@ GO111MODULE=on go test ./... -short
 2. Create an emissions scenario or use one of the evaluation emissions datasets available in the [InMAP-PAVITRA Test Case Data](https://drive.google.com/drive/folders/1-OA4D8IF2P1fuO57v2eYlW9eX1yaca2a). Emissions files should be in [shapefile](http://en.wikipedia.org/wiki/Shapefile) format where the attribute columns correspond to the names of emitted pollutants. The acceptable pollutant names are
 `VOC`, `NOx`, `NH3`, `SOx`, and `PM2_5`. Emissions units can be specified in the configuration file (discussed below) and can be short tons per year,  kilograms per year, or micrograms per second. The model can handle multiple input emissions files, and emissions can be either elevated or ground level. Files with elevated emissions need to have attribute columns labeled "height", "diam", "temp", and "velocity" containing stack information in units of m, m, K, and m/s, respectively. Emissions will be allocated from the geometries in the shape file to the InMAP-PAVITRA computational grid.
 
-3. Update the `InMAP-PAVITRA.toml` configuration file with the appropriate input data paths, emissions files, output directory, and required output variables.
+3. Open and edit the [InMAP-PAVITRA.toml](https://github.com/INMAP-PAVITRA/InMAP-PAVITRA/blob/main/InMAP-PAVITRA.toml) configuration file located in the repository's root directory. Update the input data paths, emissions files, output directory, and required output variables.
 
 4. Run the model using the following command:
 
