@@ -91,7 +91,7 @@ GO111MODULE=on go test ./... -short
    ```bash
    main.exe run steady --config=/path/to/InMAP-PAVITRA.toml
    ```
-Replace `/path/to/InMAP-PAVITRA.toml` with the actual path to your configuration file.
+	Replace `/path/to/InMAP-PAVITRA.toml` with the actual path to your configuration file.
 
 5. View the program output. The output files are in [shapefile](http://en.wikipedia.org/wiki/Shapefile) format which can be viewed in most GIS programs. One free GIS program is [QGIS](http://www.qgis.org/). By default, the InMAP-PAVITRA only outputs ground-level, but this can be changed using the configuration file.
 
